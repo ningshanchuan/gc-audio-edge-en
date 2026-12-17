@@ -1,0 +1,2 @@
+/* stand-in recordings (Microsoft Edge voice); Serena recordings play first */
+LabAudioManifest({"lesson": "edge:astronomy/measuring-distance", "voice": "edge en-US-AvaNeural", "en": "0308cbdb 18e5871a 1c1690f1 27a4f558 31fa73ea 38154d5d 3afb724c 3c28a313 3d4a5f88 3f1a9c6c 4651db83 50f178d0 5a9e0962 6c81dcf5 819aa81b 8894f0f5 b4813849 c9fe5e41 d68b8212 e11478af e3aefc89 e9609ad5 ea52b65e f8b1e464 f965d1e6"});

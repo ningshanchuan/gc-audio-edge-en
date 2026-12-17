@@ -1,0 +1,2 @@
+/* stand-in recordings (Microsoft Edge voice); Serena recordings play first */
+LabAudioManifest({"lesson": "edge:astronomy/scale-universe", "voice": "edge en-US-AvaNeural", "en": "001db5ef 05ed68da 32090591 3553a44f 35997bc4 48798267 5b43e4f5 6aaed608 7108bf90 7c794772 97384a51 984dba8c 9a158048 9e3f43f3 ac0ff45d ac38a931 b22acb77 b61cb6de b944144f c7cf23ba d80dda6f daf8c7f8 dc992a36 e2d555f4 e94b43ae f581901a fa20a9dd"});
